@@ -18,7 +18,7 @@ run 'SimulatePatternFieldii.m'
 
 ## Usage
 
-Download `WIIFO.m` and run it in MATLAB. 
+Download and run it in MATLAB. 
 Detailed instructions and example scripts will be provided later.
 
 ## Code Availability Statement
